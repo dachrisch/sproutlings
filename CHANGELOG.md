@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.20](https://github.com/dachrisch/sproutlings/compare/v1.8.19...v1.8.20) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#122](https://github.com/dachrisch/sproutlings/issues/122)) ([4f214a0](https://github.com/dachrisch/sproutlings/commit/4f214a0b0f5d2f717a924a4703188f56475107a9))
+
 ## [1.8.19](https://github.com/dachrisch/sproutlings/compare/v1.8.18...v1.8.19) (2026-11-23)
 
 
